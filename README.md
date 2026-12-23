@@ -66,4 +66,8 @@ powershell -ExecutionPolicy Bypass -File .\开发\build.ps1
 - **Arcaea 曲目与谱面资料**：参考了 [Arcaea-Chart-List](https://github.com/TechnicalVessel/Arcaea-Chart-List) 与 [Arcaea Toolbelt Data](https://github.com/DarrenDanielDay/arcaea-toolbelt-data)；后者的 MIT 许可见 [`使用说明/LICENSE-Toolbelt.txt`](使用说明/LICENSE-Toolbelt.txt)。部分侧别、SV 与定数由玩家社区补充和维护。
 - **Arcaea 名称与相关素材**：归 lowiro 及相关权利人所有；本项目是非官方的离线同人辅助工具，与游戏官方无关。
 
-本仓库目前未附适用于项目自有代码的主许可证。如果准备公开发布，请先确认第三方素材的再分发条件，并补充适合你的项目许可证。
+## 项目许可证
+
+本仓库中由作者创作的源代码、界面与文档采用 [MIT License](LICENSE) 授权，Copyright (c) 2026 Remnost。
+
+上述授权不覆盖上一节列出的第三方素材与数据，它们仍归各自权利人所有并遵循各自的许可或使用说明。公开再分发本项目前，请自行确认这些第三方内容的再分发条件。
