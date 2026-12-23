@@ -1,0 +1,160 @@
+﻿<Border xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Width="594" CornerRadius="21" BorderBrush="#CDC6E1" BorderThickness="1" Background="#F7F6FC" TextElement.FontFamily="Microsoft YaHei UI" TextElement.Foreground="#302850" TextElement.FontSize="14">
+ <Border.Resources>
+  <Style TargetType="CheckBox">
+   <Setter Property="Cursor" Value="Hand"/><Setter Property="Margin" Value="5,4"/><Setter Property="Focusable" Value="True"/>
+   <Setter Property="Template"><Setter.Value>
+    <ControlTemplate TargetType="CheckBox">
+     <Border x:Name="box" CornerRadius="12" Background="White" BorderBrush="#E5E0F1" BorderThickness="1" Padding="13,10">
+      <DockPanel LastChildFill="True">
+       <Border x:Name="toggle" DockPanel.Dock="Right" Width="37" Height="22" Background="#CBC8D9" VerticalAlignment="Center" CornerRadius="11">
+        <Ellipse x:Name="knob" HorizontalAlignment="Left" Fill="White" Width="16" Height="16" Margin="3"/>
+       </Border>
+       <StackPanel VerticalAlignment="Center">
+        <TextBlock Text="{Binding Content,RelativeSource={RelativeSource TemplatedParent}}" FontWeight="SemiBold" FontSize="15"/>
+        <TextBlock Text="{Binding Tag,RelativeSource={RelativeSource TemplatedParent}}" Foreground="#726E89" FontSize="12" Margin="0,4,0,0"/>
+       </StackPanel>
+      </DockPanel>
+     </Border>
+     <ControlTemplate.Triggers>
+      <Trigger Property="IsChecked" Value="True"><Setter TargetName="toggle" Property="Background" Value="#7255C3"/><Setter TargetName="knob" Property="HorizontalAlignment" Value="Right"/></Trigger>
+      <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="box" Property="BorderBrush" Value="#9680D4"/></Trigger>
+      <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="box" Property="BorderBrush" Value="#7654C6"/></Trigger>
+      <Trigger Property="IsEnabled" Value="False"><Setter TargetName="box" Property="Opacity" Value=".65"/></Trigger>
+     </ControlTemplate.Triggers>
+    </ControlTemplate>
+   </Setter.Value></Setter>
+  </Style>
+  <Style TargetType="Button">
+   <Setter Property="Cursor" Value="Hand"/><Setter Property="Padding" Value="17,9"/><Setter Property="FontWeight" Value="SemiBold"/>
+   <Setter Property="Background" Value="#EBE7F8"/><Setter Property="Foreground" Value="#5C478B"/>
+   <Setter Property="Template"><Setter.Value>
+    <ControlTemplate TargetType="Button">
+     <Border x:Name="bg" Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}" CornerRadius="11" BorderBrush="Transparent" BorderThickness="1">
+      <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+     </Border>
+     <ControlTemplate.Triggers>
+      <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="bg" Property="BorderBrush" Value="#AC95EB"/></Trigger>
+      <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="bg" Property="BorderBrush" Value="#9374E7"/></Trigger>
+      <Trigger Property="IsPressed" Value="True"><Setter TargetName="bg" Property="Opacity" Value=".68"/></Trigger>
+     </ControlTemplate.Triggers>
+    </ControlTemplate>
+   </Setter.Value></Setter>
+  </Style>
+  <Style TargetType="ComboBox"><Setter Property="VerticalContentAlignment" Value="Center"/><Setter Property="Padding" Value="8,4"/><Setter Property="Height" Value="32"/><Setter Property="FontSize" Value="13"/><Setter Property="Foreground" Value="#352E54"/></Style>
+ </Border.Resources>
+ <StackPanel>
+  <Border CornerRadius="20,20,0,0" Padding="19,12">
+   <Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint="1,.6"><GradientStop Color="#312B61"/><GradientStop Color="#6B52AE" Offset="1"/></LinearGradientBrush></Border.Background>
+   <Grid>
+    <Canvas IsHitTestVisible="False">
+     <Path Data="M231 53 Q330 -19 471 34 L471 46 Q345 -14 231 53Z" Fill="#2EC0B6FF"/>
+     <Path Data="M296 5 Q401 72 502 18" Stroke="#718EE8FF" StrokeThickness="1.2"/>
+     <Path Data="M405 7 l2 8 7 2 -7 2 -2 8 -2 -8 -7 -2 7 -2Z M279 29 l1 4 4 1 -4 1 -1 4 -1 -4 -4 -1 4 -1Z" Fill="#D4DCFF"/>
+    </Canvas>
+    <DockPanel>
+     <Button x:Name="close" DockPanel.Dock="Right" VerticalAlignment="Center" Padding="10" Background="#25FFFFFF" ToolTip="关闭 (Esc)"><Path Stroke="White" Data="M0 0 L12 12 M12 0 L0 12" StrokeThickness="1.7"/></Button>
+     <StackPanel x:Name="grip" Orientation="Horizontal" Background="Transparent">
+      <Image x:Name="avatar" Width="65" Height="59"/>
+      <StackPanel VerticalAlignment="Center" Margin="12,0,0,0">
+       <TextBlock Text="古德设置" Foreground="White" FontWeight="Bold" FontSize="22"/>
+       <TextBlock Text="再次启动会唤回同一个古德" Foreground="#E0DAFF" FontSize="12" Margin="0,3,0,0"/>
+      </StackPanel>
+     </StackPanel>
+    </DockPanel>
+   </Grid>
+  </Border>
+  <StackPanel Margin="15,11,15,15">
+   <UniformGrid Columns="3" Margin="6,0,6,6">
+    <Button x:Name="generalTab" Content="桌面与启动" Margin="0,0,5,0"/>
+    <Button x:Name="displayTab" Content="显示" Margin="3,0"/>
+    <Button x:Name="voiceTab" Content="互动对话" Margin="5,0,0,0"/>
+   </UniformGrid>
+   <Grid>
+   <StackPanel x:Name="generalPage">
+   <UniformGrid Columns="2">
+    <DockPanel Margin="6,5"><TextBlock Text="显示器" Width="61" VerticalAlignment="Center" FontWeight="SemiBold"/><ComboBox x:Name="monitor"/></DockPanel>
+    <DockPanel Margin="6,5"><TextBlock Text="启动时" Width="61" VerticalAlignment="Center" FontWeight="SemiBold"/><ComboBox x:Name="launch"/></DockPanel>
+   </UniformGrid>
+   <UniformGrid Columns="2" Margin="0,6,0,0">
+    <CheckBox x:Name="pinned" Content="窗口置顶" Tag="让古德显示在普通窗口上方"/>
+    <CheckBox x:Name="wander" Content="自由散步" Tag="在当前屏幕内来回走动"/>
+    <DockPanel Margin="6,5,7,5"><TextBlock Text="散步方向" Width="76" VerticalAlignment="Center" FontWeight="SemiBold"/><ComboBox x:Name="direction" ToolTip="任意方向会在每段散步开始时重新选取方向"/></DockPanel>
+    <CheckBox x:Name="through" Content="经过鼠标不停步" Tag="主动摸头、拖动仍然有效"/>
+    <CheckBox x:Name="multiple" Content="多显示器" Tag="允许拖到其他屏幕"/>
+    <CheckBox x:Name="fullscreen" Content="全屏自动隐藏" Tag="本屏应用全屏时暂时隐身"/>
+    <CheckBox x:Name="tray" Content="系统托盘" Tag="从托盘显示、隐藏或退出古德"/>
+    <CheckBox x:Name="pass" Content="鼠标穿透" Tag="点击穿过古德，同时保留托盘"/>
+    <CheckBox x:Name="login" Content="开机自启动" Tag="登录 Windows 后启动古德"/>
+    <CheckBox x:Name="eco" Content="低功耗模式" Tag="动画从每秒 30 帧降至 12 帧"/>
+   </UniformGrid>
+   </StackPanel>
+   <StackPanel x:Name="displayPage" Visibility="Hidden" Margin="6,6,6,0">
+    <Border Background="White" BorderThickness="1" BorderBrush="#E5E0F1" CornerRadius="13" Padding="4">
+     <ContentControl x:Name="displayHost" HorizontalContentAlignment="Stretch"/>
+    </Border>
+    <DockPanel Margin="6,13,6,8">
+     <TextBlock Text="服装" Width="66" VerticalAlignment="Center" FontWeight="SemiBold"/>
+     <ComboBox x:Name="outfit"/>
+    </DockPanel>
+    <UniformGrid Columns="2" Margin="-6,1">
+     <CheckBox x:Name="remember" Content="记住位置" Tag="下次回到上次停留的位置"/>
+     <CheckBox x:Name="look" Content="记住外观" Tag="保留大小、不透明度和服装"/>
+    </UniformGrid>
+    <TextBlock TextWrapping="Wrap" Margin="7,10" Foreground="#726E89" FontSize="13" LineHeight="22" Text="糖度越高，大小范围越宽。糖度降到 0 时可选 50%～200%，满糖时可选 13%～670%。糖度下降后会暂时限制大小，回升后自动恢复。"/>
+   </StackPanel>
+   <StackPanel x:Name="voicePage" Visibility="Hidden">
+    <Border Background="White" CornerRadius="12" Margin="5,4,5,5" Padding="13,10,13,9" BorderBrush="#E5E0F1" BorderThickness="1">
+     <StackPanel>
+      <DockPanel>
+       <Border DockPanel.Dock="Right" Background="#F0EBFC" CornerRadius="8" Padding="9,3">
+        <TextBlock x:Name="levelTitle" FontSize="13" Foreground="#6144AC" FontWeight="SemiBold"/>
+       </Border>
+       <TextBlock Text="对话好感度" FontSize="15" FontWeight="Bold" VerticalAlignment="Center"/>
+      </DockPanel>
+      <Slider x:Name="talkLevel" Margin="32,3,32,0" Minimum="0" LargeChange="1" SmallChange="1"
+              AutomationProperties.Name="对话好感度" TickFrequency="1" IsSnapToTickEnabled="True"/>
+      <Grid x:Name="levelLabels" Height="21" Margin="41.5,0"/>
+     </StackPanel>
+    </Border>
+    <UniformGrid Columns="2">
+     <CheckBox x:Name="TalkLove" Content="好感度影响对话" Tag="关系越亲近，语气越熟络"/>
+     <CheckBox x:Name="TalkSugar" Content="糖度影响对话" Tag="影响说话语气和主动搭话频率"/>
+     <CheckBox x:Name="TalkTease" Content="允许吐槽" Tag="对话调至损友及以上时生效"/>
+     <CheckBox x:Name="TalkChain" Content="高糖连续对话" Tag="糖度达到 80 后偶尔连说几句"/>
+     <CheckBox x:Name="TalkEggs" Content="糖度与番茄彩蛋" Tag="跨越糖度档位、连续命中等"/>
+     <CheckBox x:Name="TalkPersona" Content="隐藏人格彩蛋" Tag="高好感下的四种特别语气"/>
+     <CheckBox x:Name="TalkWalk" Content="散步时说话" Tag="散步、趴窗和坐下时的台词"/>
+     <TextBlock VerticalAlignment="Center" Margin="16,0" FontSize="12" Foreground="#73678D" Text="免打扰仍由养成手账控制"/>
+    </UniformGrid>
+    <Border Visibility="Collapsed" Background="White" CornerRadius="12" Margin="6,9,6,0" Padding="15,12" BorderBrush="#E5E0F1" BorderThickness="1">
+     <StackPanel>
+      <TextBlock Text="互动台词" FontSize="16" FontWeight="Bold"/>
+      <TextBlock Text="同编号随机选一句。表情可用 /咦、/棒棒糖、/问号脸。" Margin="0,5,0,12" FontSize="13" Foreground="#726E89"/>
+      <UniformGrid Columns="2">
+       <Button x:Name="voiceOut" Content="导出台词" Margin="0,0,5,0"/>
+       <Button x:Name="voiceIn" Content="导入台词" Margin="5,0,0,0"/>
+      </UniformGrid>
+     </StackPanel>
+    </Border>
+    <Border Background="#EDE9FA" CornerRadius="12" Margin="6,9,6,0" Padding="15,12">
+     <DockPanel>
+      <Button DockPanel.Dock="Right" x:Name="tryTalk" Content="换一句" VerticalAlignment="Center" Background="White"/>
+      <StackPanel VerticalAlignment="Center">
+       <TextBlock x:Name="voiceState" FontSize="12" Foreground="#65558D"/>
+       <TextBlock x:Name="voiceSample" Margin="0,6,7,0" FontSize="15" TextWrapping="Wrap" FontWeight="SemiBold"/>
+      </StackPanel>
+     </DockPanel>
+    </Border>
+   </StackPanel>
+   </Grid>
+   <TextBlock x:Name="status" Foreground="#665886" TextWrapping="Wrap" Margin="8,8,8,2" FontSize="12" MinHeight="18"/>
+   <DockPanel Margin="5,8,5,0">
+    <Button DockPanel.Dock="Left" x:Name="defaults" Content="恢复默认" Background="Transparent" Padding="6,8"/>
+    <Button DockPanel.Dock="Right" x:Name="save" Content="保存设置" Foreground="White" Background="#654CBD" Margin="9,0,0,0" Padding="24,9"/>
+    <Button DockPanel.Dock="Right" x:Name="cancel" Content="取消"/>
+    <Grid/>
+   </DockPanel>
+  </StackPanel>
+ </StackPanel>
+</Border>

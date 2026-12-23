@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>古德的台词与触发条件</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#292444;font:15px/1.7 "Microsoft YaHei UI",sans-serif;background:#f6f5fc}header{background:linear-gradient(115deg,#2c275c,#6951ac);color:white}header>div,main{max-width:1120px;margin:auto;padding:32px}
+h1{font-size:30px;letter-spacing:1px;margin:0 0 6px}header p{color:#ebe7ff;margin:0}h2{margin:0;color:#493788;font-size:20px}h2 small{font-size:13px;color:#8579a6;margin-left:12px;font-weight:400}p{margin:6px 0 16px}
+main{display:grid;grid-template-columns:204px minmax(0,1fr);gap:24px;padding-top:22px}
+nav{position:sticky;top:20px;align-self:start;max-height:95vh;overflow:auto}button,input{font:inherit}button{color:#50496d;background:none;border:0;cursor:pointer;border-radius:9px;padding:6px 12px;text-align:left}nav button{width:100%;display:flex;justify-content:space-between;align-items:center}button:hover{background:#e9e5f9}button[aria-pressed=true]{color:white;background:#644cb4;font-weight:700}button span{opacity:.75;font-size:13px}#tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:16px}input{border:1px solid #d5cde9;padding:9px 15px;border-radius:12px;color:inherit;flex:1 1 240px;min-width:0}input:focus{outline:2px solid #8e7ed3}#count{font-size:13px;color:#736792}#reset{color:#6142a5}section{background:white;border-radius:16px;border:1px solid #e4dff2;padding:20px 23px;margin-bottom:18px}section p{font-size:14px;color:#625d79}article{display:grid;grid-template-columns:42% 1fr;gap:18px;align-items:start;border-top:1px solid #ece9f5;padding:13px 0}article:last-child{padding-bottom:0}b{font-weight:600;color:#36285c;white-space:pre-wrap}article div{font-size:14px;color:#4f4a66}em{font-style:normal;color:#7051b6}article[hidden],section[hidden]{display:none}
+@media(max-width:760px){header>div,main{padding:16px}main{display:block}nav{display:flex;overflow:auto;margin-bottom:15px;position:static}nav button{width:auto;white-space:nowrap;gap:8px}article{grid-template-columns:1fr;gap:4px}section{padding:15px}h1{font-size:24px}}
+@media print{nav,#tools{display:none}main,header>div{display:block;padding:0}header,body,header p{background:white;color:#222}section{border:0;padding:0;margin:18px 0}article{break-inside:avoid}h2,section p{break-after:avoid}}
+</style>
+<header><div><h1>古德的台词与触发条件</h1><p>共 266 条默认台词、提示与备选句式，其中 188 条可在「古德设置 → 互动对话」中导出编辑。花括号中的内容会随实际情况替换。</p></div></header>
+<main>
+<nav aria-label="场景分类"><button aria-pressed="true">全部条目<span>266</span></button><button aria-pressed="false">启动与偏好<span>5</span></button><button aria-pressed="false">位置与窗口<span>2</span></button><button aria-pressed="false">聊天与主动搭话<span>7</span></button><button aria-pressed="false">普通聊天轮换<span>9</span></button><button aria-pressed="false">签到<span>1</span></button><button aria-pressed="false">生日与节日<span>12</span></button><button aria-pressed="false">手账抽歌<span>1</span></button><button aria-pressed="false">今日运势<span>7</span></button><button aria-pressed="false">古德今天打什么歌<span>9</span></button><button aria-pressed="false">选歌对话的回答<span>7</span></button><button aria-pressed="false">养成手账提示<span>11</span></button><button aria-pressed="false">桌宠设置提示<span>4</span></button><button aria-pressed="false">玩家备选句式<span>3</span></button><button aria-pressed="false">触摸与戳脸<span>36</span></button><button aria-pressed="false">下午茶<span>27</span></button><button aria-pressed="false">中键扔番茄<span>19</span></button><button aria-pressed="false">打歌与成绩<span>39</span></button><button aria-pressed="false">散步与睡眠<span>32</span></button><button aria-pressed="false">闲聊与关系<span>23</span></button><button aria-pressed="false">糖度与隐藏人格<span>12</span></button></nav>
+<div><div id="tools"><input id="q" type="search" placeholder="搜台词、触发条件或场景，例如「糖度」「戳脸」「SV」" aria-label="查找台词"><span id="count" aria-live="polite">110 条</span><button id="reset">重置</button></div>
+<section><h2>启动与偏好<small>5 条</small></h2><p>开机或手动启动程序时，先尝试当天尚未领取的生日或节日彩蛋。没有新彩蛋时，按前三条的顺序问候，显示 5 秒。{称呼，}表示填写了称呼才加上称呼和逗号。</p><article><b>存档异常，请查看养成</b><div>启动时，养成存档和备用存档都未能正常读取。</div></article>
+<article><b>右键打开音游手账</b><div>普通启动，没有填写称呼。</div></article>
+<article><b><em>{称呼}</em>，又见面啦！</b><div>普通启动，已填写称呼。</div></article>
+<article><b><em>{称呼，}</em>我记住啦！</b><div>在养成手账的「我的偏好」保存有效信息，而且没有因此触发新彩蛋。</div></article>
+<article><b>我在这里！</b><div>重复启动、双击托盘图标或从托盘唤回。若设置已打开、处于鼠标穿透模式或检测到旧版，优先显示设置。</div></article></section>
+<section><h2>位置与窗口<small>2 条</small></h2><p>拖动古德和选择窗口时的提示。</p><article><b>这里风景不错！</b><div>按住古德移动超过 4 个窗口逻辑单位，拖动结束时松开鼠标。</div></article>
+<article><b>换个普通窗口试试吧</b><div>选择「趴在刚才的窗口上」时，没有可用的普通窗口，或窗口太窄、在屏幕底部露出的区域太少。</div></article></section>
+<section><h2>聊天与主动搭话<small>7 条</small></h2><p>点衣服或空闲时可触发。主动搭话按糖度等待 3～30 分钟，免打扰、打盹和面板打开时暂停。这组是常规轮换台词。</p><article><b>肚子在打拍子了……</b><div>第 1、3、5… 次聊天，饱腹低于 25。</div></article>
+<article><b>陪我打个盹好吗？</b><div>第 1、3、5… 次聊天，精力低于 20。</div></article>
+<article><b>今天想多被摸摸头。</b><div>第 1、3、5… 次聊天，心情低于 35。</div></article>
+<article><b>还喜欢<em>{喜好}</em>吗？</b><div>第 1、4、7… 次聊天，已填写喜好。</div></article>
+<article><b><em>{称呼}</em>，最喜欢和你打歌！</b><div>第 2、5、8… 次聊天，已填写称呼，好感度至少 65。</div></article>
+<article><b><em>{称呼}</em>，一起听首歌吧？</b><div>第 2、5、8… 次聊天，已填写称呼，好感度低于 65。</div></article>
+<article><b>有你陪着真好。</b><div>第 3、7、11… 次聊天，好感度至少 35。</div></article></section>
+<section><h2>普通聊天轮换<small>9 条</small></h2><p>聊天没有命中上一组时，依次使用这九句。只有使用普通台词才推进轮换，重启后从头开始。</p><article><b>这蛇怎么还会拐弯？</b><div>普通聊天第 1 句。</div></article>
+<article><b>天键可别漏了。</b><div>普通聊天第 2 句。</div></article>
+<article><b>再来一次就能 PM！</b><div>普通聊天第 3 句。</div></article>
+<article><b>古德一点也不糖</b><div>普通聊天第 4 句。糖度数值不会影响出现条件。</div></article>
+<article><b>就差一个 FAR……</b><div>普通聊天第 5 句，与实际打歌成绩无关。</div></article>
+<article><b>再来一把就回家！</b><div>普通聊天第 6 句。</div></article>
+<article><b>今天推分了吗？</b><div>普通聊天第 7 句。</div></article>
+<article><b>今天也要好好休息呀</b><div>普通聊天第 8 句。</div></article>
+<article><b>我没睡，我在读谱。</b><div>普通聊天第 9 句，下次回到第 1 句。</div></article></section>
+<section><h2>签到<small>1 条</small></h2><p>签到成功时触发。</p><article><b>连续签到 <em>{天数}</em> 天啦！</b><div>当天首次签到成功。连续签到天数中断后重新从 1 开始。</div></article></section>
+<section><h2>生日与节日<small>12 条</small></h2><p>使用电脑本地日期。启动、保存偏好、跨日后首次符合待机条件时检查。每天仅首次触发气泡和奖励，养成手账仍会显示当天祝福。优先级为生日、Arcaea 周年、农历节日、公历节日。农历跳过闰月。</p><article><b><em>{称呼，}</em>生日快乐！</b><div>当天公历月日与「我的偏好」中的生日一致。</div></article>
+<article><b>Arcaea <em>{周年数}</em> 周年快乐！</b><div>2018 年起，每年 3 月 9 日。周年数为当年年份减 2017。</div></article>
+<article><b>春节快乐！红包里藏着个 PM！</b><div>农历正月初一。</div></article>
+<article><b>七夕啦，和我合奏一曲吧！</b><div>农历七月初七。</div></article>
+<article><b>中秋快乐！月饼分你一半。</b><div>农历八月十五。</div></article>
+<article><b>新年快乐，第一首打什么？</b><div>1 月 1 日，元旦。</div></article>
+<article><b>留了一颗巧克力给你。</b><div>2 月 14 日，情人节。</div></article>
+<article><b>今天可以多吃一块蛋糕！</b><div>6 月 1 日，儿童节。这句与下午茶的食品种类无关。</div></article>
+<article><b>不给糖就捣蛋！</b><div>10 月 31 日，万圣夜。</div></article>
+<article><b>平安夜，一起看星星吧。</b><div>12 月 24 日，平安夜。</div></article>
+<article><b>圣诞快乐！礼物藏好啦。</b><div>12 月 25 日，圣诞节。</div></article>
+<article><b>明年也一起打歌吧！</b><div>12 月 31 日，跨年夜。</div></article></section>
+<section><h2>手账抽歌<small>1 条</small></h2><p>从音游手账抽取歌曲时触发。</p><article><b>就这首啦！</b><div>音游手账中点击「随机一首」，当前列表至少有一张谱面。与独立的选歌对话不同。</div></article></section>
+<section><h2>今日运势<small>7 条</small></h2><p>显示在音游手账底部。程序以本地日期 yyyy-MM-dd 生成固定数值，除以 7 的余数决定当天文案。同一天重开不会重新抽取。 计算方法为从 19 开始，依次乘 31 再加上日期中每个字符的编码，每步保留低 32 位，最后清除最高符号位。</p><article><b>手感正热，先拿一首 EX！</b><div>日期数值余数为 0。</div></article>
+<article><b>今天适合读谱，留意交叉手。</b><div>日期数值余数为 1。</div></article>
+<article><b>先稳住左手，再追一次新纪录。</b><div>日期数值余数为 2。</div></article>
+<article><b>节奏很稳，试试收掉那一个 FAR。</b><div>日期数值余数为 3。</div></article>
+<article><b>放松手腕，跟着鼓点走。</b><div>日期数值余数为 4。</div></article>
+<article><b>今天适合复习老歌，看看能否全连。</b><div>日期数值余数为 5。</div></article>
+<article><b>从慢歌热身，给红蓝蛇留点余力。</b><div>日期数值余数为 6。</div></article></section>
+<section><h2>古德今天打什么歌<small>9 条</small></h2><p>从右键菜单选歌、启动时打开选歌面板，或点「换一首」。仅推荐明确标注无 SV 的暗侧或灾厄侧谱面，难度为 FTR、ETR、BYD 或 INS。先抽歌再抽该歌的合格谱面。下列理由按顺序判断，最后三句随机选一。</p><article><b>这次没找到合适的歌。帮我看看手账里还有没有标了「无 SV」的暗侧或灾厄侧谱面吧。</b><div>没有可推荐的谱面，或整个曲库不足三个不同曲名。不显示回答气泡。</div></article>
+<article><b>你这张都打到一千万分啦！我就爱看你打这种没变速的<em>{侧别}</em>谱，再来一遍嘛。</b><div>本地该谱面的最高分至少 10,000,000。</div></article>
+<article><b>离 EX 就差 <em>{分差}</em> 分了！这张又没变速，今天陪你把这点分追回来。</b><div>最高分至少 9,750,000 且低于 9,800,000。分差等于 9,800,000 减去最高分。</div></article>
+<article><b>今天想挑战一下 <em>{定数}</em> 的大歌！<em>{侧别}</em>配上 <em>{物量}</em> 个音符，够忙了，还好没有变速。</b><div>未命中成绩理由且定数至少 11.4。当前内置无 SV 的暗侧和灾厄侧谱面最高为 11.3，需新增合格谱面或修改标签、定数才会出现。</div></article>
+<article><b>别看是小歌，这张有 <em>{物量}</em> 个音符呢！好在没有变速，正好一口气练练耐力。</b><div>未命中以上理由，物量至少 1,300。</div></article>
+<article><b>先拿这张 <em>{定数}</em> 热热手吧！我喜欢<em>{侧别}</em>的背景，又没有变速，慢慢找手感就好。</b><div>未命中以上理由，定数低于 9.0。</div></article>
+<article><b>我就喜欢<em>{侧别}</em>的背景！这张 <em>{定数}</em> 没有变速，今天想踏踏实实把每个音都接住。</b><div>其余情况，随机理由之一。</div></article>
+<article><b>这张<em>{侧别}</em>的 <em>{难度}</em> 没有变速，正合我意！你负责接住这 <em>{物量}</em> 个音，我负责喊加油。</b><div>其余情况，随机理由之二。难度为 FTR 等代号。</div></article>
+<article><b>定数 <em>{定数}</em>，又是我喜欢的<em>{侧别}</em>！不用分心盯变速，今天就拿它练准度吧。</b><div>其余情况，随机理由之三。</div></article></section>
+<section><h2>选歌对话的回答<small>7 条</small></h2><p>第一项随机显示一句赞同。第二、三项各抽一个不同句式和曲名，不重复推荐曲，歌曲不受侧别、大小或 SV 限制。每首歌优先从可标 SV 的难度里随机选一张，若没有则使用其他难度。古德按所选难度的最新标签回答。</p><article><b>对吧！就知道你懂这张谱！</b><div>选择第 1 项「神曲神谱我懂得欣赏」。</div></article>
+<article><b>那当然，咱俩就爱这口！</b><div>选择第 1 项「还是你选的歌不烧心」。</div></article>
+<article><b>嘿嘿，咱俩想到一块儿去了！</b><div>选择第 1 项「你怎么知道我想打这歌」。</div></article>
+<article><b>史你也玩？</b><div>选择第 2 或第 3 项，谱面属于光侧、消色侧或殸侧，且标为有 SV。优先于大小歌。</div></article>
+<article><b>那你品味也可以。</b><div>选择第 2 或第 3 项，谱面属于暗侧或灾厄侧，且标为无 SV。优先于大小歌。</div></article>
+<article><b>大歌你也玩？</b><div>第 2 或第 3 项不满足以上两种组合，定数至少 11.4。</div></article>
+<article><b>小歌你也玩？</b><div>第 2 或第 3 项不满足以上两种组合，定数低于 11.4。</div></article></section>
+<section><h2>养成手账提示<small>11 条</small></h2><p>这些文字出现在手账底部。当天的特殊祝福优先于常规状态，之后依次检查睡眠、饱腹、精力、心情和偏好。互动后的短提示通常显示约 4 秒。投喂成功还会重复显示「食物名 · 对应台词」。</p><article><b>正在打盹，每分钟恢复 2 点精力。</b><div>非特殊日期，古德正在睡觉。</div></article>
+<article><b>肚子在咕咕叫，想吃块点心。</b><div>清醒且饱腹低于 25。</div></article>
+<article><b>有点困了，打个盹吧。</b><div>未命中以上状态，精力低于 20。</div></article>
+<article><b>想要你摸摸头。</b><div>未命中以上状态，心情低于 35。</div></article>
+<article><b><em>{称呼，}</em>今天也一起听歌吧。</b><div>未命中以上状态，未填写喜好。</div></article>
+<article><b><em>{称呼，}</em>还记得你喜欢<em>{喜好}</em>。</b><div>未命中以上状态，已填写喜好。</div></article>
+<article><b>今天已经签过啦，明天见！</b><div>重复签到的保护提示。正常情况下当天签过后按钮会禁用。</div></article>
+<article><b>签到成功   好感 +4   心情 +8</b><div>签到成功后的手账提示，与连续签到气泡同时出现。</div></article>
+<article><b>只保存在这台电脑，留空可清除对应内容。</b><div>进入「我的偏好」。</div></article>
+<article><b>请输入有效的月和日，例如 06-18。</b><div>保存偏好时填写了无效生日。</div></article>
+<article><b>存档无法写入，本次进度可能丢失。</b><div>养成存档写入异常时，覆盖其他手账底部提示。</div></article></section>
+<section><h2>桌宠设置提示<small>4 条</small></h2><p>这是桌宠本体的状态气泡。系统弹窗、普通按钮说明以及曲库文件导入报错不作为角色台词。</p><article><b>从托盘可以找到我！</b><div>保存设置后，鼠标穿透处于启用状态。</div></article>
+<article><b>设置没能保存</b><div>程序运行时自动保存桌宠设置失败，且尚未进入退出流程。</div></article>
+<article><b>托盘启动失败</b><div>启动时创建托盘失败。此提示可能随即被启动问候覆盖。</div></article>
+<article><b>托盘不可用，穿透已关闭</b><div>应用新设置时创建托盘失败，自动关闭托盘和鼠标穿透。</div></article></section>
+<section><h2>玩家备选句式<small>3 条</small></h2><p>这三句来自选歌对话的玩家气泡，末尾另附谱面难度，不计入古德台词。第 1 项的三种赞同句和对应答复见「选歌对话的回答」。</p><article><b>感觉不如《<em>{曲名}</em>》</b><div>第 2 或第 3 项，随机句式之一。</div></article>
+<article><b>还是《<em>{曲名}</em>》最好玩</b><div>第 2 或第 3 项，随机句式之二。</div></article>
+<article><b>我觉得《<em>{曲名}</em>》更不错</b><div>第 2 或第 3 项，随机句式之三。</div></article></section>
+<section><h2>触摸与戳脸<small>36 条</small></h2><p>连续点击间隔小于 1.6 秒，高糖时偶尔提前进入下一档。</p><article><b>怎么了？</b><div>摸头 · 好感 不限 · 糖度 0–19 · 常规 · pet.1</div></article>
+<article><b>你好呀。</b><div>摸头 · 好感 不限 · 糖度 20–59 · 常规 · pet.2</div></article>
+<article><b>你谁啊！！！</b><div>摸头 · 好感 不限 · 糖度 60–100 · 常规 · pet.3</div></article>
+<article><b>再摸一下？</b><div>摸头 · 好感 65+ · 糖度 不限 · 亲近 · pet.4</div></article>
+<article><b>你在打连击吗？</b><div>摸头 · 好感 200+ · 糖度 不限 · 吐槽 · pet.5</div></article>
+<article><b>嗯。</b><div>摸头 · 好感 35–89 · 糖度 0–19 · 亲近 · pet.10</div></article>
+<article><b>手感还不错吧？</b><div>摸头 · 好感 35–89 · 糖度 20–59 · 亲近 · pet.11</div></article>
+<article><b>摸摸摸摸摸！</b><div>摸头 · 好感 35–89 · 糖度 60–100 · 亲近 · pet.12</div></article>
+<article><b>又是你。</b><div>摸头 · 好感 90+ · 糖度 0–19 · 亲近 · pet.20</div></article>
+<article><b>手感怎么样？</b><div>摸头 · 好感 90+ · 糖度 20–59 · 亲近 · pet.21</div></article>
+<article><b>你在打连击吗？？？</b><div>摸头 · 好感 90+ · 糖度 60–100 · 亲近 · pet.22</div></article>
+<article><b>嗯？</b><div>戳脸第 1 次 · 好感 不限 · 糖度 0–19 · 常规 · poke.1</div></article>
+<article><b>诶？</b><div>戳脸第 1 次 · 好感 不限 · 糖度 20–59 · 常规 · poke.2</div></article>
+<article><b>谁点的这个天键？</b><div>戳脸第 1 次 · 好感 不限 · 糖度 60–100 · 常规 · poke.3</div></article>
+<article><b>干嘛？</b><div>戳脸第 1 次 · 好感 65+ · 糖度 不限 · 亲近 · poke.4</div></article>
+<article><b>干嘛呀你。</b><div>戳脸第 1 次 · 好感 200+ · 糖度 不限 · 吐槽 · poke.5</div></article>
+<article><b>又来。</b><div>戳脸第 2 次 · 好感 不限 · 糖度 0–19 · 常规 · poke2.1</div></article>
+<article><b>又戳我……</b><div>戳脸第 2 次 · 好感 不限 · 糖度 20–59 · 常规 · poke2.2</div></article>
+<article><b>双押也不是这样打的！</b><div>戳脸第 2 次 · 好感 不限 · 糖度 60–100 · 常规 · poke2.3</div></article>
+<article><b>又干嘛？</b><div>戳脸第 2 次 · 好感 65+ · 糖度 不限 · 亲近 · poke2.4</div></article>
+<article><b>手指闲着呢？</b><div>戳脸第 2 次 · 好感 200+ · 糖度 不限 · 吐槽 · poke2.5</div></article>
+<article><b>停。</b><div>连续戳脸 3～4 次 · 好感 不限 · 糖度 0–19 · 常规 · poke3.1</div></article>
+<article><b>脸要被戳扁啦！</b><div>连续戳脸 3～4 次 · 好感 不限 · 糖度 20–59 · 常规 · poke3.2</div></article>
+<article><b>要戳出谱面了！</b><div>连续戳脸 3～4 次 · 好感 不限 · 糖度 60–100 · 常规 · poke3.3</div></article>
+<article><b>轻点，脸还要用呢。</b><div>连续戳脸 3～4 次 · 好感 65+ · 糖度 不限 · 亲近 · poke3.4</div></article>
+<article><b>你没有自己的脸吗？</b><div>连续戳脸 3～4 次 · 好感 200+ · 糖度 不限 · 吐槽 · poke3.5</div></article>
+<article><b>够了。</b><div>连续戳脸 5～9 次 · 好感 不限 · 糖度 0–19 · 常规 · poke5.1</div></article>
+<article><b>这串还没完吗？</b><div>连续戳脸 5～9 次 · 好感 不限 · 糖度 20–59 · 常规 · poke5.2</div></article>
+<article><b>纵连！是纵连！</b><div>连续戳脸 5～9 次 · 好感 不限 · 糖度 60–100 · 常规 · poke5.3</div></article>
+<article><b>这么喜欢我的脸？</b><div>连续戳脸 5～9 次 · 好感 65+ · 糖度 不限 · 亲近 · poke5.4</div></article>
+<article><b>建议去打纵连。</b><div>连续戳脸 5～9 次 · 好感 200+ · 糖度 不限 · 吐槽 · poke5.5</div></article>
+<article><b>十连了。</b><div>连续戳脸至少 10 次 · 好感 不限 · 糖度 0–19 · 常规 · poke10.1</div></article>
+<article><b>好快，接不住了！</b><div>连续戳脸至少 10 次 · 好感 不限 · 糖度 20–59 · 常规 · poke10.2</div></article>
+<article><b>PURE PURE PURE PURE</b><div>连续戳脸至少 10 次 · 好感 不限 · 糖度 60–100 · 常规 · poke10.3</div></article>
+<article><b>十连！这次算你全连。</b><div>连续戳脸至少 10 次 · 好感 65+ · 糖度 不限 · 亲近 · poke10.4</div></article>
+<article><b>这个速度怎么还会漏？</b><div>连续戳脸至少 10 次 · 好感 200+ · 糖度 不限 · 吐槽 · poke10.5</div></article></section>
+<section><h2>下午茶<small>27 条</small></h2><p>普通反馈参考投喂前糖度。加糖或降糖跨越档位时，可能改说彩蛋。</p><article><b>正好饿了。</b><div>投喂面包 · 好感 不限 · 糖度 0–19 · 常规 · bread.1</div></article>
+<article><b>面包软乎乎的！</b><div>投喂面包 · 好感 不限 · 糖度 20–59 · 常规 · bread.2</div></article>
+<article><b>你想给我降糖？</b><div>投喂面包 · 好感 不限 · 糖度 60–100 · 常规 · bread.3</div></article>
+<article><b>给你留一片。</b><div>投喂面包 · 好感 65+ · 糖度 不限 · 亲近 · bread.4</div></article>
+<article><b>连面包都不抹果酱？</b><div>投喂面包 · 好感 200+ · 糖度 不限 · 吐槽 · bread.5</div></article>
+<article><b>吨吨吨。</b><div>投喂大水 · 好感 不限 · 糖度 0–19 · 常规 · water.1</div></article>
+<article><b>咕嘟咕嘟，喝饱啦！</b><div>投喂大水 · 好感 不限 · 糖度 20–59 · 常规 · water.2</div></article>
+<article><b>你居然给我喝大水？</b><div>投喂大水 · 好感 不限 · 糖度 60–100 · 常规 · water.3</div></article>
+<article><b>我喝完了，你也喝点。</b><div>投喂大水 · 好感 65+ · 糖度 不限 · 亲近 · water.4</div></article>
+<article><b>你是不是看我不顺眼？</b><div>投喂大水 · 好感 200+ · 糖度 不限 · 吐槽 · water.5</div></article>
+<article><b>偶尔吃一个也行。</b><div>投喂棒棒糖 · 好感 不限 · 糖度 0–19 · 常规 · candy.1</div></article>
+<article><b>就甜这一次！</b><div>投喂棒棒糖 · 好感 不限 · 糖度 20–59 · 常规 · candy.2</div></article>
+<article><b>再来十个！！！</b><div>投喂棒棒糖 · 好感 不限 · 糖度 60–100 · 常规 · candy.3</div></article>
+<article><b>这颗是我喜欢的味道。</b><div>投喂棒棒糖 · 好感 65+ · 糖度 不限 · 亲近 · candy.4</div></article>
+<article><b>别藏了，还有一根吧？</b><div>投喂棒棒糖 · 好感 200+ · 糖度 不限 · 吐槽 · candy.5</div></article>
+<article><b>谢谢。</b><div>投喂牛奶 · 好感 不限 · 糖度 0–19 · 常规 · milk.1</div></article>
+<article><b>奶香浓浓的！</b><div>投喂牛奶 · 好感 不限 · 糖度 20–59 · 常规 · milk.2</div></article>
+<article><b>奶奶奶奶奶奶奶！</b><div>投喂牛奶 · 好感 不限 · 糖度 60–100 · 常规 · milk.3</div></article>
+<article><b>这杯好喝，记住了。</b><div>投喂牛奶 · 好感 65+ · 糖度 不限 · 亲近 · milk.4</div></article>
+<article><b>我的奶瓶怎么又空了？</b><div>投喂牛奶 · 好感 200+ · 糖度 不限 · 吐槽 · milk.5</div></article>
+<article><b>吃饱了。</b><div>拒绝点心 · 好感 不限 · 糖度 0–19 · 常规 · full.1</div></article>
+<article><b>已经吃饱啦！</b><div>拒绝点心 · 好感 不限 · 糖度 20–59 · 常规 · full.2</div></article>
+<article><b>再吃就要滚着走了！</b><div>拒绝点心 · 好感 不限 · 糖度 60–100 · 常规 · full.3</div></article>
+<article><b>喝不下。</b><div>拒绝饮料 · 好感 不限 · 糖度 0–19 · 常规 · power.1</div></article>
+<article><b>现在精神满满！</b><div>拒绝饮料 · 好感 不限 · 糖度 20–59 · 常规 · power.2</div></article>
+<article><b>我能再跑十圈！！！</b><div>拒绝饮料 · 好感 不限 · 糖度 60–100 · 常规 · power.3</div></article>
+<article><b>我还能吃！</b><div>满糖时再吃棒棒糖 · 好感 不限 · 糖度 100 · 彩蛋 · fullcandy</div></article></section>
+<section><h2>中键扔番茄<small>19 条</small></h2><p>按头顶中键即可连投，间隔不超过 2 秒算连击。加糖每 30 秒最多一次，每次 +5。冷却不限制投掷。</p><article><b>为什么扔我？</b><div>番茄命中 · 好感 不限 · 糖度 0–19 · 常规 · tomato.1</div></article>
+<article><b>接住了，用脸。</b><div>番茄命中 · 好感 不限 · 糖度 20–59 · 常规 · tomato.2</div></article>
+<article><b>？？？？？？</b><div>番茄命中 · 好感 不限 · 糖度 60–100 · 常规 · tomato.3</div></article>
+<article><b>浪费粮食。</b><div>番茄命中 · 好感 65+ · 糖度 不限 · 亲近 · tomato.4</div></article>
+<article><b>你又来了。</b><div>番茄命中 · 好感 200+ · 糖度 不限 · 吐槽 · tomato.5</div></article>
+<article><b>浪费粮食。</b><div>番茄命中 · 好感 35–89 · 糖度 0–59 · 亲近 · tomato.t1</div></article>
+<article><b>番茄大战开始了！</b><div>番茄命中 · 好感 35–89 · 糖度 60–100 · 亲近 · tomato.h1</div></article>
+<article><b>你又来了。</b><div>番茄命中 · 好感 90–499 · 糖度 0–59 · 亲近 · tomato.t2</div></article>
+<article><b>接得好！再来！</b><div>番茄命中 · 好感 90–499 · 糖度 60–100 · 亲近 · tomato.h2</div></article>
+<article><b>真有你的。</b><div>番茄命中 · 好感 500+ · 糖度 0–59 · 亲近 · tomato.t3</div></article>
+<article><b>你扔的是番茄还是红蛇？</b><div>番茄命中 · 好感 500+ · 糖度 60–100 · 亲近 · tomato.h3</div></article>
+<article><b>最后一颗理智也被你砸没了。</b><div>番茄使糖度升到 100 · 好感 不限 · 糖度 不限 · 彩蛋 · redmax</div></article>
+<article><b>上一颗还没擦掉呢！</b><div>间隔不超 2 秒，连中第 2 颗 · 好感 不限 · 糖度 不限 · 彩蛋 · red2</div></article>
+<article><b>三连！这串红键还有多长？</b><div>连中第 3～4 颗 · 好感 不限 · 糖度 不限 · 彩蛋 · red3</div></article>
+<article><b>慢点！番茄酱要溢出来了！</b><div>连中第 5～9 颗 · 好感 不限 · 糖度 不限 · 彩蛋 · red5</div></article>
+<article><b>我头顶是番茄加工厂吗？</b><div>连中至少 10 颗 · 好感 不限 · 糖度 不限 · 彩蛋 · red10</div></article>
+<article><b>今天的番茄摄入量超标了。</b><div>当天第 10 次命中 · 好感 不限 · 糖度 不限 · 彩蛋 · redday</div></article>
+<article><b>番茄照收，糖还没到点！</b><div>加糖冷却期间再次命中 · 好感 不限 · 糖度 不限 · 彩蛋 · redcool</div></article>
+<article><b>这颗终于是甜的了！</b><div>冷却结束后再次加糖 · 好感 不限 · 糖度 不限 · 彩蛋 · redback</div></article></section>
+<section><h2>打歌与成绩<small>39 条</small></h2><p>录分先看 PM、1 FAR 和挑战，之后依次看是否低于历史最佳、EX+、光类侧有 SV、个人纪录。批量导入不逐条触发。</p><article><b>开打。</b><div>打一首 Arcaea · 好感 不限 · 糖度 0–19 · 常规 · play.1</div></article>
+<article><b>这次一定能 PM！</b><div>打一首 Arcaea · 好感 不限 · 糖度 20–59 · 常规 · play.2</div></article>
+<article><b>红蛇蓝蛇都给我过来！！！</b><div>打一首 Arcaea · 好感 不限 · 糖度 60–100 · 常规 · play.3</div></article>
+<article><b>你打地键，我接蛇！</b><div>打一首 Arcaea · 好感 65+ · 糖度 不限 · 亲近 · play.4</div></article>
+<article><b>别又在开头重开啊。</b><div>打一首 Arcaea · 好感 200+ · 糖度 不限 · 吐槽 · play.5</div></article>
+<article><b>怎么又打这个？</b><div>模拟打歌或录分，光类侧有 SV · 好感 不限 · 糖度 0–19 · 常规 · sv.1</div></article>
+<article><b>这条蛇还会变速啊。</b><div>模拟打歌或录分，光类侧有 SV · 好感 不限 · 糖度 20–59 · 常规 · sv.2</div></article>
+<article><b>这变速！眼睛跟不上了！</b><div>模拟打歌或录分，光类侧有 SV · 好感 不限 · 糖度 60–100 · 常规 · sv.3</div></article>
+<article><b>我陪你接这条蛇。</b><div>模拟打歌或录分，光类侧有 SV · 好感 65+ · 糖度 不限 · 亲近 · sv.4</div></article>
+<article><b>史你也玩？？？</b><div>模拟打歌或录分，光类侧有 SV · 好感 200+ · 糖度 不限 · 吐槽 · sv.5</div></article>
+<article><b>漂亮。</b><div>达成 PM · 好感 不限 · 糖度 0–19 · 常规 · PM.1</div></article>
+<article><b>PM！一颗都没漏！</b><div>达成 PM · 好感 不限 · 糖度 20–59 · 常规 · PM.2</div></article>
+<article><b>全 P！！！让我看看！</b><div>达成 PM · 好感 不限 · 糖度 60–100 · 常规 · PM.3</div></article>
+<article><b>这局我得记一辈子。</b><div>达成 PM · 好感 65+ · 糖度 不限 · 亲近 · PM.4</div></article>
+<article><b>开了吧，兄弟。</b><div>达成 PM · 好感 200+ · 糖度 不限 · 吐槽 · PM.5</div></article>
+<article><b>很稳。</b><div>达到 EX+ · 好感 不限 · 糖度 0–19 · 常规 · EX.1</div></article>
+<article><b>打得不错，EX+！</b><div>达到 EX+ · 好感 不限 · 糖度 20–59 · 常规 · EX.2</div></article>
+<article><b>这就是实力吗？？？</b><div>达到 EX+ · 好感 不限 · 糖度 60–100 · 常规 · EX.3</div></article>
+<article><b>这张终于拿下了！</b><div>达到 EX+ · 好感 65+ · 糖度 不限 · 亲近 · EX.4</div></article>
+<article><b>你偷偷练了几天？</b><div>达到 EX+ · 好感 200+ · 糖度 不限 · 吐槽 · EX.5</div></article>
+<article><b>又进步了。</b><div>刷新个人纪录 · 好感 不限 · 糖度 0–19 · 常规 · PB.1</div></article>
+<article><b>又多捡了几分！</b><div>刷新个人纪录 · 好感 不限 · 糖度 20–59 · 常规 · PB.2</div></article>
+<article><b>新纪录！！！</b><div>刷新个人纪录 · 好感 不限 · 糖度 60–100 · 常规 · PB.3</div></article>
+<article><b>我就知道你能行！</b><div>刷新个人纪录 · 好感 65+ · 糖度 不限 · 亲近 · PB.4</div></article>
+<article><b>谁允许你这么强的？</b><div>刷新个人纪录 · 好感 200+ · 糖度 不限 · 吐槽 · PB.5</div></article>
+<article><b>下次加油。</b><div>低于历史最佳或潜力值下降 · 好感 不限 · 糖度 0–19 · 常规 · DOWN.1</div></article>
+<article><b>掉的分，咱们慢慢捡。</b><div>低于历史最佳或潜力值下降 · 好感 不限 · 糖度 20–59 · 常规 · DOWN.2</div></article>
+<article><b>再来一把就捡回来了！</b><div>低于历史最佳或潜力值下降 · 好感 不限 · 糖度 60–100 · 常规 · DOWN.3</div></article>
+<article><b>累了就靠我这儿歇会儿。</b><div>低于历史最佳或潜力值下降 · 好感 65+ · 糖度 不限 · 亲近 · DOWN.4</div></article>
+<article><b>你刚才闭着眼打的吗？</b><div>低于历史最佳或潜力值下降 · 好感 200+ · 糖度 不限 · 吐槽 · DOWN.5</div></article>
+<article><b>就差一点。</b><div>仅一个 FAR · 好感 不限 · 糖度 0–19 · 常规 · FAR.1</div></article>
+<article><b>就差这一个 FAR！</b><div>仅一个 FAR · 好感 不限 · 糖度 20–59 · 常规 · FAR.2</div></article>
+<article><b>谁把这个 FAR 放在这的！</b><div>仅一个 FAR · 好感 不限 · 糖度 60–100 · 常规 · FAR.3</div></article>
+<article><b>过了。</b><div>完成今日挑战 · 好感 不限 · 糖度 0–19 · 常规 · WIN.1</div></article>
+<article><b>挑战完成！一起往前走。</b><div>完成今日挑战 · 好感 不限 · 糖度 20–59 · 常规 · WIN.2</div></article>
+<article><b>拿下！！！下一张呢？</b><div>完成今日挑战 · 好感 不限 · 糖度 60–100 · 常规 · WIN.3</div></article>
+<article><b>记下了。</b><div>普通录分 · 好感 不限 · 糖度 0–19 · 常规 · OK.1</div></article>
+<article><b>这局记好啦。</b><div>普通录分 · 好感 不限 · 糖度 20–59 · 常规 · OK.2</div></article>
+<article><b>记好啦！再来再来！</b><div>普通录分 · 好感 不限 · 糖度 60–100 · 常规 · OK.3</div></article></section>
+<section><h2>散步与睡眠<small>32 条</small></h2><p>自动散步事件有 35% 概率说话，至少间隔 45 秒。</p><article><b>出去走走。</b><div>开始散步 · 好感 不限 · 糖度 0–19 · 常规 · walk.1</div></article>
+<article><b>去桌面那头看看。</b><div>开始散步 · 好感 不限 · 糖度 20–59 · 常规 · walk.2</div></article>
+<article><b>出发出发出发！</b><div>开始散步 · 好感 不限 · 糖度 60–100 · 常规 · walk.3</div></article>
+<article><b>跟我一起走吗？</b><div>开始散步 · 好感 65+ · 糖度 不限 · 亲近 · walk.4</div></article>
+<article><b>你的桌面该收拾了。</b><div>开始散步 · 好感 200+ · 糖度 不限 · 吐槽 · walk.5</div></article>
+<article><b>到头了。</b><div>散步碰到屏幕边缘 · 好感 不限 · 糖度 0–19 · 常规 · wall.1</div></article>
+<article><b>掉头，继续走。</b><div>散步碰到屏幕边缘 · 好感 不限 · 糖度 20–59 · 常规 · wall.2</div></article>
+<article><b>撞墙了！！！</b><div>散步碰到屏幕边缘 · 好感 不限 · 糖度 60–100 · 常规 · wall.3</div></article>
+<article><b>差点走出你的屏幕了。</b><div>散步碰到屏幕边缘 · 好感 65+ · 糖度 不限 · 亲近 · wall.4</div></article>
+<article><b>休息一会儿。</b><div>坐在任务栏 · 好感 不限 · 糖度 0–19 · 常规 · sit.1</div></article>
+<article><b>这个位置不错。</b><div>坐在任务栏 · 好感 不限 · 糖度 20–59 · 常规 · sit.2</div></article>
+<article><b>此地被我占领了！</b><div>坐在任务栏 · 好感 不限 · 糖度 60–100 · 常规 · sit.3</div></article>
+<article><b>你也坐下来歇会儿。</b><div>坐在任务栏 · 好感 65+ · 糖度 不限 · 亲近 · sit.4</div></article>
+<article><b>看看你在干什么。</b><div>趴在窗口 · 好感 不限 · 糖度 0–19 · 常规 · peek.1</div></article>
+<article><b>这边视野真好。</b><div>趴在窗口 · 好感 不限 · 糖度 20–59 · 常规 · peek.2</div></article>
+<article><b>让我康康！</b><div>趴在窗口 · 好感 不限 · 糖度 60–100 · 常规 · peek.3</div></article>
+<article><b>我就趴这儿陪你。</b><div>趴在窗口 · 好感 65+ · 糖度 不限 · 亲近 · peek.4</div></article>
+<article><b>又在偷偷干什么？</b><div>趴在窗口 · 好感 200+ · 糖度 不限 · 吐槽 · peek.5</div></article>
+<article><b>……</b><div>窗口移动或消失后脱离 · 好感 不限 · 糖度 0–19 · 常规 · fall.1</div></article>
+<article><b>我先下来啦。</b><div>窗口移动或消失后脱离 · 好感 不限 · 糖度 20–59 · 常规 · fall.2</div></article>
+<article><b>啊啊啊啊啊！</b><div>窗口移动或消失后脱离 · 好感 不限 · 糖度 60–100 · 常规 · fall.3</div></article>
+<article><b>还好接住了！</b><div>窗口移动或消失后脱离 · 好感 65+ · 糖度 不限 · 亲近 · fall.4</div></article>
+<article><b>下次挪窗提前说啊！</b><div>窗口移动或消失后脱离 · 好感 200+ · 糖度 不限 · 吐槽 · fall.5</div></article>
+<article><b>晚安。</b><div>开始打盹 · 好感 不限 · 糖度 0–19 · 常规 · nap.1</div></article>
+<article><b>打个盹，充充电。</b><div>开始打盹 · 好感 不限 · 糖度 20–59 · 常规 · nap.2</div></article>
+<article><b>我怎么可能睡得着？</b><div>开始打盹 · 好感 不限 · 糖度 60–100 · 常规 · nap.3</div></article>
+<article><b>记得叫醒我。</b><div>开始打盹 · 好感 65+ · 糖度 不限 · 亲近 · nap.4</div></article>
+<article><b>嗯？</b><div>结束打盹 · 好感 不限 · 糖度 0–19 · 常规 · wake.1</div></article>
+<article><b>睡得好舒服。</b><div>结束打盹 · 好感 不限 · 糖度 20–59 · 常规 · wake.2</div></article>
+<article><b>谁在召唤古德！</b><div>结束打盹 · 好感 不限 · 糖度 60–100 · 常规 · wake.3</div></article>
+<article><b>还好醒来你还在。</b><div>结束打盹 · 好感 65+ · 糖度 不限 · 亲近 · wake.4</div></article>
+<article><b>你最好有事。</b><div>结束打盹 · 好感 200+ · 糖度 不限 · 吐槽 · wake.5</div></article></section>
+<section><h2>闲聊与关系<small>23 条</small></h2><p>根据亲密度、糖度、偏好和已有成绩选台词。</p><article><b>今天打蛇了吗？</b><div>闲聊与主动搭话 · 好感 不限 · 糖度 0–19 · 常规 · chat.1</div></article>
+<article><b>一起听首歌吧？</b><div>闲聊与主动搭话 · 好感 不限 · 糖度 20–59 · 常规 · chat.2</div></article>
+<article><b>古德一点也不糖！</b><div>闲聊与主动搭话 · 好感 不限 · 糖度 60–100 · 常规 · chat.3</div></article>
+<article><b>你为什么一直盯着我？</b><div>闲聊与主动搭话 · 好感 65+ · 糖度 不限 · 亲近 · chat.4</div></article>
+<article><b>你是不是又在摸鱼？</b><div>闲聊与主动搭话 · 好感 200+ · 糖度 不限 · 吐槽 · chat.5</div></article>
+<article><b>今天也请多关照。</b><div>闲聊的关系话题 · 好感 0–34 · 糖度 不限 · 关系 · bond.0</div></article>
+<article><b>有你陪着真好。</b><div>闲聊的关系话题 · 好感 35–64 · 糖度 不限 · 关系 · bond.1</div></article>
+<article><b>最佳搭档，来打一首？</b><div>闲聊的关系话题 · 好感 65–89 · 糖度 不限 · 关系 · bond.2</div></article>
+<article><b>我可没在等你哦。</b><div>闲聊的关系话题 · 好感 90–199 · 糖度 不限 · 关系 · bond.3</div></article>
+<article><b>你又在跟哪条蛇较劲？</b><div>闲聊的关系话题 · 好感 200–499 · 糖度 不限 · 关系 · bond.4</div></article>
+<article><b>老搭档，今天先打哪张？</b><div>闲聊的关系话题 · 好感 500+ · 糖度 不限 · 关系 · bond.5</div></article>
+<article><b>安静一会儿。</b><div>闲聊的糖度话题 · 好感 不限 · 糖度 0–19 · 糖度 · mood.0</div></article>
+<article><b>听点什么好呢？</b><div>闲聊的糖度话题 · 好感 不限 · 糖度 20–39 · 糖度 · mood.1</div></article>
+<article><b>今天手感怎么样？</b><div>闲聊的糖度话题 · 好感 不限 · 糖度 40–59 · 糖度 · mood.2</div></article>
+<article><b>我想去谱面里跑两圈！</b><div>闲聊的糖度话题 · 好感 不限 · 糖度 60–79 · 糖度 · mood.3</div></article>
+<article><b>蛇蛇蛇蛇蛇！</b><div>闲聊的糖度话题 · 好感 不限 · 糖度 80–99 · 糖度 · mood.4</div></article>
+<article><b>古德一点也不糖！！！</b><div>闲聊的糖度话题 · 好感 不限 · 糖度 100 · 糖度 · mood.5</div></article>
+<article><b>{昵称}，一起听首歌吧？</b><div>闲聊，已填昵称 · 好感 35+ · 糖度 不限 · 彩蛋 · nick</div></article>
+<article><b>还喜欢《{喜欢的歌}》吗？</b><div>闲聊，已填喜欢的歌 · 好感 35+ · 糖度 不限 · 彩蛋 · fav</div></article>
+<article><b>你那张谱离 EX 还差{分差}分。</b><div>闲聊，有接近 EX 的成绩 · 好感 65+ · 糖度 不限 · 彩蛋 · best</div></article>
+<article><b>我突然想到一个很好笑的事情。</b><div>主动连续说话，第 1 句 · 好感 不限 · 糖度 80+ · 彩蛋 · chain</div></article>
+<article><b>算了，不告诉你。</b><div>主动连续说话，第 2 句 · 好感 不限 · 糖度 80+ · 彩蛋 · chain2</div></article>
+<article><b>……其实是我忘了。</b><div>主动连续说话，第 3 句 · 好感 不限 · 糖度 80+ · 彩蛋 · chain3</div></article></section>
+<section><h2>糖度与隐藏人格<small>12 条</small></h2><p>同一糖度档位的变化提示间隔至少 5 分钟。人格彩蛋在闲聊时随机出现。</p><article><b>感觉自己精神起来了。</b><div>糖度升到 60 · 好感 不限 · 糖度 不限 · 彩蛋 · up60</div></article>
+<article><b>我好像有点糖了。</b><div>糖度升到 80 · 好感 不限 · 糖度 不限 · 彩蛋 · up80</div></article>
+<article><b>古德一点也不糖！</b><div>糖度升到 100 · 好感 不限 · 糖度 不限 · 彩蛋 · up100</div></article>
+<article><b>刚才发生了什么？</b><div>满糖后自然降到 80 · 好感 不限 · 糖度 不限 · 彩蛋 · down80</div></article>
+<article><b>我刚才没说什么奇怪的话吧？</b><div>从高糖降到 20 以下 · 好感 不限 · 糖度 不限 · 彩蛋 · down20</div></article>
+<article><b>无糖，健康。</b><div>糖度降到 0 · 好感 不限 · 糖度 不限 · 彩蛋 · zero</div></article>
+<article><b>睡一觉果然好多了。</b><div>打盹降糖超过 30 后醒来 · 好感 不限 · 糖度 不限 · 彩蛋 · longnap</div></article>
+<article><b>嗯。听着呢。</b><div>高冷古德 · 好感 200+ · 糖度 0–10 · 人格 · cold</div></article>
+<article><b>别硬撑，今天已经很棒了。</b><div>甜心古德 · 好感 200+ · 糖度 40–60 · 人格 · kind</div></article>
+<article><b>谁把我谱面里的糖偷走了！</b><div>发糖古德 · 好感 200+ · 糖度 90+ · 人格 · hype</div></article>
+<article><b>老搭档，糖度已经 PM 了！</b><div>完全体古德 · 好感 500+ · 糖度 100 · 人格 · ultimate</div></article>
+<article><b>现在申请加一条红蛇！</b><div>完全体连续说话 · 好感 500+ · 糖度 100 · 人格 · ultimate2</div></article></section>
+<p id="empty" hidden>没有匹配的条目。可以换个关键词或重置分类。</p>
+</div></main>
+<script>
+const q=document.getElementById("q"),buttons=[...document.querySelectorAll("nav button")],sections=[...document.querySelectorAll("section")];let active=0;
+function filter(){const terms=q.value.toLowerCase().split(/\s+/).filter(Boolean);let hits=0;
+sections.forEach((sec,i)=>{const prefix=sec.querySelector("h2").firstChild.textContent+" "+sec.querySelector("p").textContent;let shown=0;sec.querySelectorAll("article").forEach(row=>{row.hidden=!!active&&active!==i+1||!terms.every(t=>(prefix+" "+row.textContent).toLowerCase().includes(t));if(!row.hidden)shown++});sec.hidden=!shown;hits+=shown});
+document.getElementById("count").textContent=hits+" 条";document.getElementById('empty').hidden=hits>0}
+function choose(i){active=i;buttons.forEach((btn,k)=>btn.setAttribute("aria-pressed",String(i===k)));filter();window.scrollTo(0,0)}
+buttons.forEach((btn,i)=>btn.onclick=()=>choose(i));q.oninput=filter;document.getElementById("reset").onclick=()=>{q.value="";choose(0);q.focus()};
+</script></html>

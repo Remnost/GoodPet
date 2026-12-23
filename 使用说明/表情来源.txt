@@ -1,0 +1,8 @@
+古德 · 选歌对话贴表情
+
+Faces.zip 内含 322 个静态表情和对应名称，取自 QFace 公开整理的 QQ 系统表情。
+来源 https://github.com/koishijs/QFace/tree/3b03a2a8b73a30d3890718f2ec8c9bbd0c38ae8a/public/assets/qq_emoji
+QQ 表情版权归腾讯公司所有，仅供学习交流，请勿用于商业用途。
+另有 10 个图标由程序单独绘制，包括参照截图绘制的托脸、红圈。
+
+运行时使用内置表情资源，不需要登录 QQ。最近使用的表情编号保存在 %LOCALAPPDATA%\GoodPet\recent-faces.txt。
